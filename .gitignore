@@ -1,0 +1,33 @@
+# Historial y temporales de R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj.user
+
+# renv: se versiona renv.lock, NO la carpeta de librerías
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/staging/
+
+# Datos crudos pesados (GBIF completo puede pesar mucho)
+# Descomenta si NO quieres subir los CSV crudos a GitHub:
+# data/raw/*
+# !data/raw/.gitkeep
+
+# Datos de clima/rasters (WorldClim, etc. - muy pesados, no deben ir a Git)
+*.tif
+*.tiff
+*.asc
+*.bil
+*.nc
+
+# Salidas grandes
+outputs/models/*.RData
+outputs/models/*.rds
+
+# Sistema
+.DS_Store
+Thumbs.db
